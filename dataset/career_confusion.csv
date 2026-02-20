@@ -1,0 +1,91 @@
+text,label
+I don't know what to choose after engineering,stream_confusion
+I am confused between MBA and MS,stream_confusion
+Should I choose computer science or electronics,stream_confusion
+I am unsure whether to take biology or maths,stream_confusion
+I don't know which stream suits me,stream_confusion
+I am confused after 12th about my future,stream_confusion
+Engineering or arts I cannot decide,stream_confusion
+I am stuck between two career paths,stream_confusion
+Not sure which degree to pursue,stream_confusion
+I am confused about selecting my major,stream_confusion
+Everyone says MBA is better but I am unsure,stream_confusion
+I am not able to decide between government job and private job,stream_confusion
+Should I prepare for UPSC or go abroad,stream_confusion
+I cannot decide between IT and core field,stream_confusion
+I feel lost choosing my specialization,stream_confusion
+My parents want me to become a doctor,family_pressure
+My parents are forcing me to take medicine,family_pressure
+My family wants engineering but I like arts,family_pressure
+My parents don't support my career choice,family_pressure
+I am pressured by my family to take civil services,family_pressure
+My parents are not allowing me to choose my interest,family_pressure
+My father insists I join family business,family_pressure
+My family is deciding my future for me,family_pressure
+I am choosing this career only because of my parents,family_pressure
+My parents think my dream career is useless,family_pressure
+Family expectations are stressing me about career,family_pressure
+My relatives are forcing me into government job,family_pressure
+I feel trapped by family career expectations,family_pressure
+My parents rejected my dream career,family_pressure
+I am not allowed to follow my passion,family_pressure
+Coding is too hard maybe I should quit,self_doubt
+I don't think I am smart enough for engineering,self_doubt
+I feel I am not capable of cracking exams,self_doubt
+Maybe I am not talented for this field,self_doubt
+I doubt my abilities in programming,self_doubt
+I don't believe I can succeed,self_doubt
+I feel like I will fail in my career,self_doubt
+I am not confident about my skills,self_doubt
+Maybe I chose the wrong field,self_doubt
+I feel inferior to my classmates,self_doubt
+I am scared I cannot achieve success,self_doubt
+I feel I am not good at anything,self_doubt
+I don't trust my career decisions,self_doubt
+I lack confidence in my academic abilities,self_doubt
+I think others are better than me,self_doubt
+I don't know my strengths,skill_confusion
+I don't know what skills I have,skill_confusion
+I am unsure about my talents,skill_confusion
+I don't know what I am good at,skill_confusion
+I don't know which skill to develop,skill_confusion
+I am confused about my abilities,skill_confusion
+I cannot identify my core skills,skill_confusion
+I don't know whether I am creative or technical,skill_confusion
+I am not sure about my strengths and weaknesses,skill_confusion
+I am confused about what I can do well,skill_confusion
+I don't know which certification to take,skill_confusion
+I am unsure which technical skill to learn,skill_confusion
+I don't know which area suits my personality,skill_confusion
+I cannot understand my interest area,skill_confusion
+I don't know which subject I am strong in,skill_confusion
+I want to switch from mechanical to IT,career_switch
+I want to change my field after graduation,career_switch
+I am thinking of moving from engineering to MBA,career_switch
+I want to change my career path completely,career_switch
+I am planning to leave my current profession,career_switch
+I feel like switching from coding to design,career_switch
+I want to move into data science from civil engineering,career_switch
+I am considering changing my stream,career_switch
+I want to quit my job and start something new,career_switch
+I am planning to change domains,career_switch
+I want to switch from biology to computer science,career_switch
+I feel like changing my specialization,career_switch
+I am thinking of transitioning into AI field,career_switch
+I want to change my profession,career_switch
+I am planning to explore a different industry,career_switch
+I love programming and want to become a developer,not_confused
+I am confident about my career in data science,not_confused
+I enjoy learning AI and machine learning,not_confused
+I am sure about becoming a doctor,not_confused
+I have decided to prepare for civil services,not_confused
+I am happy with my career choice,not_confused
+I know my strengths clearly,not_confused
+I am focused on becoming a software engineer,not_confused
+I am determined to pursue MBA,not_confused
+I am passionate about biotechnology,not_confused
+I clearly know my future goals,not_confused
+I am confident in my decision,not_confused
+I have a clear career plan,not_confused
+I am satisfied with my academic path,not_confused
+I know exactly what I want to do,not_confused

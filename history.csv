@@ -1,0 +1,13 @@
+username,date,text,prediction,confidence,sentiment
+admin,2026-02-19 22:48:11.983248,"My parents are forcing me to choose engineering even though I am not interested in it.
+",Parents Pressure,35.334000193387325,-0.125
+admin,2026-02-19 22:49:18.398378,"My parents are forcing me to choose engineering even though I am not interested in it.
+",Parents Pressure,35.334000193387325,-0.125
+admin,2026-02-19 22:52:06.329141,"My parents are forcing me to choose engineering even though I am not interested in it.
+",Parents Pressure,35.334000193387325,-0.125
+admin,2026-02-19 22:59:46.515730,"{
+  ""text"": ""I feel confused about my career""
+}
+",Passion Confusion,30.146605097901254,-0.4
+admin,2026-02-19 23:00:29.579151,"I feel confused about my career
+",Passion Confusion,30.146605097901258,-0.4
